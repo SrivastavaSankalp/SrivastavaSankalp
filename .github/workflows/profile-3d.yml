@@ -2,7 +2,7 @@ name: Generate 3D Contribution Profile
 
 on:
   schedule:
-    - cron: "0 18 * * *"
+  - cron: "30 6 * * *"
   workflow_dispatch:
   push:
     branches:
