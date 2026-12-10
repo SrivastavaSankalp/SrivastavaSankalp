@@ -1,135 +1,154 @@
-<h1 align="center">
-  Hi there, I'm Sankalp Srivastava 👋
-</h1>
+<div align="center">
 
-<h3 align="center">
-  B.Tech CSE @ VIT Bhopal | Campus Ambassador @ Techfest, IIT Bombay
-</h3>
+# Hey, I'm Sankalp Srivastava 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&background=00000000&center=true&vCenter=true&width=650&lines=Building+software+projects+and+simulations;Solving+problems+with+Java%2C+Python+%26+C%2B%2B;Developing+web+interfaces+and+ML+applications" alt="Typing SVG" />
-</p>
+### AI/ML • Software Development • Research
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sankalp-srivastava-84285b406/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sankalp.srivastava2006@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+**B.Tech Computer Science @ VIT Bhopal** · **Campus Ambassador, Techfest IIT Bombay**
+
+<p>
   <a href="https://github.com/SrivastavaSankalp">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://komarev.com/ghpvc/?username=SrivastavaSankalp&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  </a>
+  <a href="https://github.com/SrivastavaSankalp?tab=followers">
+    <img src="https://img.shields.io/github/followers/SrivastavaSankalp?label=Followers&style=social" alt="GitHub followers" />
   </a>
 </p>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+useful+software;Exploring+AI%2FML+and+Deep+Learning;Learning+by+building+and+breaking;Open+to+collaboration+and+open+source" alt="Typing SVG" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Second-year **B.Tech Computer Science** student at **VIT Bhopal**.
-- 💻 Focused on **Data Structures & Algorithms** in Java and C++.
-- 🐍 Building data analysis and simulation tools using **Python**.
-- 🌐 Developing web interfaces with **HTML, CSS & JavaScript**.
-- 🤖 Exploring applied machine learning workflows with **PyTorch**.
+- 🎓 Second-year B.Tech Computer Science student at **VIT Bhopal**.
+- 🧠 Interested in **applied AI/ML, deep learning, computer vision, and full-stack development**.
+- 💻 Strengthening problem-solving and DSA with **Java and C++**.
+- 🧪 Building projects with **Python, PyTorch, Transformers, React, TypeScript, and FastAPI**.
+- 🌱 Learning to design, implement, evaluate, and explain systems—not just make them work.
+- 🤝 Campus Ambassador at **Techfest, IIT Bombay**; interested in open-source collaboration and research.
 
----
+## 🧰 Tech Stack
 
-## 🏆 Leadership & Achievements
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" alt="Python, Java, C++, JavaScript, TypeScript, HTML and CSS" />
+</p>
 
-- 🏛️ **Campus Ambassador** — Techfest, IIT Bombay
-- 🥉 **3rd Place (UI/UX Track)** — IEEE Hackathon 2026 (*Project: ScholarSaarthi*, Team NIMBUS_011)
+### Frameworks, Libraries & AI/ML
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,fastapi,pytorch,opencv" alt="React, Vite, FastAPI, PyTorch and OpenCV" />
+  <br/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face Transformers" />
+  <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+</p>
 
----
-
-## 🛠️ Tech Stack
-
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,python,cpp" alt="Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Web Technologies</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js" alt="Web Technologies" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI / Data</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools & Platforms</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools & Platforms" />
-    </td>
-  </tr>
-</table>
-
----
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux" alt="Git, GitHub, VS Code, Visual Studio and Linux" />
+</p>
 
 ## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td>
-      <h3>⚛️ <a href="https://github.com/SrivastavaSankalp/Quantum-System-Simulator">Quantum System Simulator</a></h3>
-      <sub>Python · Physics Simulation · Scientific Computing</sub>
-      <br><br>
-      Simulates and visualizes quantum mechanics models—including a <b>particle in a box</b> and a <b>quantum harmonic oscillator</b>.
-      <br><br>
-      <b>Tech:</b> <code>Python</code>
+    <td width="50%" valign="top">
+      <h3>⚛️ Quantum System Simulator</h3>
+      <p>Python-based computational simulation of fundamental quantum systems, including a particle in a 1D box and the quantum harmonic oscillator.</p>
+      <p><strong>Focus:</strong> Numerical methods, wavefunctions, probability densities, energy levels, and uncertainty analysis.</p>
+      <p><a href="https://github.com/SrivastavaSankalp/Quantum-System-Simulator">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 Movie Recommender System</h3>
+      <p>A command-line movie discovery tool built with Python and Pandas.</p>
+      <p><strong>Features:</strong> Search, genre/rating/year filters, movie details, pagination, and similar-movie suggestions.</p>
+      <p><a href="https://github.com/SrivastavaSankalp/movie-recommender-system">View repository ↗</a></p>
     </td>
   </tr>
-</table>
-
-<br>
-
-<table>
   <tr>
-    <td>
-      <h3>🎬 <a href="https://github.com/SrivastavaSankalp/movie-recommender-system">Movie Recommender System</a></h3>
-      <sub>Python · Data Analysis · Recommendation Engine</sub>
-      <br><br>
-      Filters movie datasets using <b>Python and Pandas</b> to recommend films based on user preferences.
-      <br><br>
-      <b>Tech:</b> <code>Python</code> · <code>Pandas</code>
+    <td width="50%" valign="top">
+      <h3>🏨 Hotel Management System</h3>
+      <p>A Python CLI application for room booking, restaurant orders, and bill generation.</p>
+      <p><strong>Focus:</strong> Input handling, menu-driven workflows, and billing logic.</p>
+      <p><a href="https://github.com/SrivastavaSankalp/SankalpSrivastava25BCE10202">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔬 Current Learning & Research</h3>
+      <p>Exploring low-light image enhancement, code-switched toxicity detection, healthcare-oriented software, and energy-aware scheduling.</p>
+      <p><strong>Focus:</strong> Reproducible experiments, evaluation, and end-to-end implementation.</p>
+      <p><em>Work in progress — public repositories will be linked when ready.</em></p>
     </td>
   </tr>
 </table>
 
-<br>
+## 🏆 Leadership & Achievements
 
-<table>
-  <tr>
-    <td>
-      <h3>🏨 <a href="https://github.com/SrivastavaSankalp/SankalpSrivastava25BCE10202">Hotel Management System</a></h3>
-      <sub>Python · CLI Application · Operations Management</sub>
-      <br><br>
-      A command-line application automating <b>room bookings, restaurant orders, and customer billing</b>.
-      <br><br>
-      <b>Tech:</b> <code>Python</code>
-    </td>
-  </tr>
-</table>
+- 🏛️ **Campus Ambassador** — Techfest, IIT Bombay.
+- 🥈 **2nd Place, UI/UX Track** — IEEE Hackathon 2026, VIT Bhopal, with team **NIMBUS_011** for *JARVIS: The Living Assistant*.
 
-<br>
+## 📊 GitHub Analytics
 
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sankalp-srivastava-84285b406/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+<div align="center">
+  <a href="https://github.com/SrivastavaSankalp">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=SrivastavaSankalp&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Sankalp's GitHub statistics" />
   </a>
+  <a href="https://github.com/SrivastavaSankalp">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrivastavaSankalp&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  </a>
+</div>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=SrivastavaSankalp&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SrivastavaSankalp&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+</div>
+
+## 🏔️ Developer Activity Terrain
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/main/profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/main/profile-3d-contrib/profile-green.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/main/profile-3d-contrib/profile-green.svg" alt="3D GitHub contribution calendar" />
+  </picture>
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/SrivastavaSankalp/SrivastavaSankalp/output/github-snake.svg" />
+  </picture>
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SrivastavaSankalp&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
   <a href="mailto:sankalp.srivastava2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
+  <a href="https://github.com/SrivastavaSankalp">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/" >
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — replace with your profile URL" />
+  </a>
+</div>
+
+<div align="center">
+  <sub>“Build with curiosity. Learn with consistency. Improve with every iteration.”</sub>
+</div>
