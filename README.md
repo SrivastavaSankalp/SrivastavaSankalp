@@ -88,7 +88,7 @@
 ## 🏆 Leadership & Achievements
 
 - 🏛️ **Campus Ambassador** — Techfest, IIT Bombay.
-- 🥈 **2nd Place, UI/UX Track** — IEEE Hackathon 2026, VIT Bhopal, with team **NIMBUS_011** for *JARVIS: The Living Assistant*.
+- 🥈 **3rd Place, UI/UX Track PS-" The Process Everyone Dreads"** — IEEE Hackathon 2026, VIT Bhopal, with team **NIMBUS_011** for **ScholarSaarthi: Sarkari Scholarships.Simplified**.
 
 ## 📊 GitHub Analytics
 
